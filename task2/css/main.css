@@ -1,0 +1,102 @@
+body {
+  background-color: rgb(255, 241, 252);
+}
+
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+.people {
+  align-self: center;
+  height: 200px;
+  width: fit-content;
+}
+
+.card-bottom {
+  margin-top: auto;
+}
+
+#site-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 20px;
+  padding-left:50px;
+  padding-right:50px;
+  background-color: rgb(250, 233, 247);
+}
+
+#members {
+  text-align:center;
+  padding-bottom:20px;
+}
+
+#header-title h5{
+  font-size: x-large;
+}
+
+#header-elements {
+  grid-column: 1;
+}
+
+#navigation {
+  grid-column: 2;
+  background-color: white;
+  border-radius: 40px;
+  font-size: medium;
+}
+
+#navigation a {
+  color: rgb(91, 42, 88);
+  border-radius: 10px
+}
+
+.nav-tabs .nav-link.active {
+  background-color:rgb(168, 111, 163);
+}
+ 
+.nav-link:hover {
+  background-color: rgb(188, 117, 183);
+}
+
+.btn.btn-primary {
+  background-color: rgb(188, 117, 183);
+}
+
+.info-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.info-links a {
+  background-color: rgb(239, 159, 255);
+  border-radius: 10px;
+  color: black;
+}
+
+#footer-elements {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: rgb(250, 233, 247);
+}
+
+#footer-elements p {
+  font-size: large;
+  text-align: center;
+}
+
+.program-description-container {
+  background-image: linear-gradient(rgba(0,0,0,.0), rgba(0,0,0,.0)) , url("../photo/vostok-bg.jpg");
+  text-align: center;
+  color: white;
+}
+
+.program-description-container a {
+  color: rgb(239, 159, 255)
+}
